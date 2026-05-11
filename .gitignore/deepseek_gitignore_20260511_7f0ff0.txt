@@ -1,0 +1,93 @@
+# ========== Python ke liye ==========
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv
+.env
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ========== SQL / Database ke liye ==========
+# SQLite databases (yeh ignore karna chahiye agar file bahut bari hai)
+*.sqlite3
+*.db
+*.sqlite
+db.sqlite3
+db.sqlite3-journal
+
+# SQL Server files (agar aap SQL Server use kar rahe ho)
+*.mdf
+*.ldf
+*.ndf
+
+# ========== Sensitive information ke liye ==========
+.env
+.env.local
+.env.*.local
+secrets.py
+config.py (agar usme password hai to)
+
+# ========== IDE settings ke liye ==========
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# ========== OS specific junk ==========
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+.directory
