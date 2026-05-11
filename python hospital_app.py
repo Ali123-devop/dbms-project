@@ -973,7 +973,7 @@ ADD_MEDICINE_HTML = BASE_TEMPLATE.replace('{% block content %}{% endblock %}', "
 </form>
 """)
 
-# ========================================
+
 # START SERVER
 # ========================================
 if __name__ == '__main__':
